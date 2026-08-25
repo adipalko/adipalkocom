@@ -33,6 +33,11 @@ const nextConfig: NextConfig = {
         destination: 'https://yogacurator.adipalko.com',
         permanent: false,
       },
+      {
+        source: '/asinguard',
+        destination: 'https://www.getasinguard.com',
+        permanent: false,
+      },
     ];
   },
 };

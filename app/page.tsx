@@ -49,6 +49,13 @@ const PROJECTS = [
     tags: ["wellness", "curation", "fitness"],
     link: "/yogacurator",
   },
+  {
+    title: "ASINGuard",
+    description:
+      "An autonomous AI agent for Amazon sellers. It reads every critical review across a whole ASIN catalog, groups complaints into real root causes, and ranks listings by risk — so nothing gets missed as the catalog grows.",
+    tags: ["amazon", "ai agent", "ecommerce"],
+    link: "/asinguard",
+  },
 ];
 
 function TypewriterTagline() {
