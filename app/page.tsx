@@ -8,6 +8,13 @@ const TAGLINE = "I build things that I consider cool with AI.";
 
 const PROJECTS = [
   {
+    title: "ASINGuard",
+    description:
+      "An autonomous AI agent for Amazon sellers. It reads every critical review across a whole ASIN catalog, groups complaints into real root causes, and ranks listings by risk — so nothing gets missed as the catalog grows.",
+    tags: ["amazon", "ai agent", "ecommerce"],
+    link: "/asinguard",
+  },
+  {
     title: "Hatraot (התראות)",
     description:
       "A data visualization tool for Home Front Command alerts. It breaks down historical alert data by city and hour to find patterns and trends over time — turning raw emergency data into something legible.",
@@ -48,13 +55,6 @@ const PROJECTS = [
       "My very first project. A platform that curates and organizes yoga content by difficulty, style, and focus — built to cut through the noise and help users find the exact practice they need.",
     tags: ["wellness", "curation", "fitness"],
     link: "/yogacurator",
-  },
-  {
-    title: "ASINGuard",
-    description:
-      "An autonomous AI agent for Amazon sellers. It reads every critical review across a whole ASIN catalog, groups complaints into real root causes, and ranks listings by risk — so nothing gets missed as the catalog grows.",
-    tags: ["amazon", "ai agent", "ecommerce"],
-    link: "/asinguard",
   },
 ];
 
