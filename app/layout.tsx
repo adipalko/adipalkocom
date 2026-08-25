@@ -18,13 +18,23 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.adipalko.com"),
   title: "Adi Palkovic — Portfolio",
   description:
     "Personal portfolio of AI hobby projects by Adi Palkovic — Industrial Engineer, MBA, and AI Hobbyist.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Adi Palkovic — Portfolio",
     description: "A notebook of AI experiments, agents, and weekend builds.",
+    url: "/",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Adi Palkovic — Portfolio",
+    description: "A notebook of AI experiments, agents, and weekend builds.",
   },
 };
 
