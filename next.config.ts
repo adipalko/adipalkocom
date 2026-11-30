@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
+// Bites (restaurant list) is a separate Vercel project, served here under /bites
+const BITES_ORIGIN = "https://bites-sooty.vercel.app";
+
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return [
+      { source: '/bites', destination: `${BITES_ORIGIN}/bites` },
+      { source: '/bites/:path*', destination: `${BITES_ORIGIN}/bites/:path*` },
+    ];
+  },
   async redirects() {
     return [
       {
