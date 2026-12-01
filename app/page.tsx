@@ -127,16 +127,16 @@ function AboutSection() {
 
       <div className="flex flex-col gap-4 text-sm sm:text-base leading-relaxed" style={{ color: "#1a237e", opacity: 0.88 }}>
         <p>
-          <span className="font-semibold">TL;DR</span> — I&apos;m a tinkerer with a background in Marketing and Retail who likes to build things.
+          <span className="font-semibold">TL;DR</span> — I&apos;m an operations and technology leader (Industrial Engineer, MBA) who builds AI tools and agents.
         </p>
 
         {expanded && (
           <>
             <p>
-              I&apos;ve spent the last 15 years in marketing and retail, mostly figuring out how to scale brands in places like TLV, NYC and London.
+              I&apos;ve spent the last 15 years in marketing, eCommerce and operations, scaling brands in TLV, NYC and London. I was COO of a $20M multi-channel eCommerce business, and today I lead technology and AI transformation at Moore Management Consulting.
             </p>
             <p>
-              It&apos;s been a long run of managing Amazon portfolios and global logistics, which eventually sparked a curiosity about the technical &ldquo;how&rdquo; behind the scenes. These days, I&apos;m back in Tel Aviv and spending my free time building things I consider cool. I&apos;m using this site as a personal scratchpad to see how far I can get with AI agents and rapid prototyping — it&apos;s less of a professional portfolio and more of a record of what happens when I start tinkering with a new idea.
+              It&apos;s been a long run of managing Amazon portfolios and global logistics, which eventually sparked a curiosity about the technical &ldquo;how&rdquo; behind the scenes. These days I&apos;m back in Tel Aviv, and I build my own tools with AI agents and rapid prototyping. This site collects those projects, from Amazon review analysis to data dashboards and apps for my family.
             </p>
             <p>
               When I&apos;m away from the screen, I&apos;m usually out for a run or traveling somewhere new.
