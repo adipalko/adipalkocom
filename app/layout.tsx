@@ -21,20 +21,20 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.adipalko.com"),
   title: "Adi Palkovic — Portfolio",
   description:
-    "Personal portfolio of AI hobby projects by Adi Palkovic — Industrial Engineer, MBA, and AI Hobbyist.",
+    "Personal AI projects by Adi Palkovic — operations and technology leader, Industrial Engineer and MBA.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Adi Palkovic — Portfolio",
-    description: "A notebook of AI experiments, agents, and weekend builds.",
+    description: "AI agents, tools and experiments built by Adi Palkovic.",
     url: "/",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Adi Palkovic — Portfolio",
-    description: "A notebook of AI experiments, agents, and weekend builds.",
+    description: "AI agents, tools and experiments built by Adi Palkovic.",
   },
 };
 
