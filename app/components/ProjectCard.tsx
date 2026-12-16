@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowUpRight } from "lucide-react";
+import posthog from "posthog-js";
 
 interface ProjectCardProps {
   title: string;
@@ -37,6 +38,7 @@ export default function ProjectCard({
             href={link}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => posthog.capture("project_view_clicked", { project_title: title })}
             className="shrink-0 flex items-center gap-1.5 px-3 py-1.5 border-2 text-xs font-semibold tracking-wider uppercase transition-colors duration-150 hover:bg-[#d96a58] hover:border-[#d96a58]"
             style={{
               fontFamily: "var(--font-mono), 'JetBrains Mono', monospace",

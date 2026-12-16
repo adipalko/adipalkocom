@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Linkedin, Github, Twitter, Mail } from "lucide-react";
+import posthog from "posthog-js";
 import ProjectCard from "./components/ProjectCard";
 
 const TAGLINE = "I build things that I consider cool with AI.";
@@ -13,6 +14,19 @@ const PROJECTS = [
       "An autonomous AI agent for Amazon sellers. It reads every critical review across a whole ASIN catalog, groups complaints into real root causes, and ranks listings by risk — so nothing gets missed as the catalog grows.",
     tags: ["amazon", "ai agent", "ecommerce"],
     link: "/asinguard",
+  },
+  {
+    title: "Ezra",
+    description:
+      "A personal AI assistant on WhatsApp that tracks our family’s finances, schedules and shopping.",
+    tags: ["ai assistant", "whatsapp", "family"],
+  },
+  {
+    title: "The Little Detectives (הבלשים הקטנים)",
+    description:
+      "A quest-style detective game in Hebrew for young kids. Players explore rooms, follow clues and solve puzzles to crack the case — practicing letters, counting and early math along the way.",
+    tags: ["kids", "quest game", "hebrew"],
+    link: "/little-detectives",
   },
   {
     title: "Hatraot (התראות)",
@@ -145,7 +159,13 @@ function AboutSection() {
         )}
 
         <button
-          onClick={() => setExpanded(!expanded)}
+          onClick={() => {
+            const nextExpanded = !expanded;
+            setExpanded(nextExpanded);
+            posthog.capture("about_details_toggled", {
+              expanded: nextExpanded,
+            });
+          }}
           className="self-start text-sm font-semibold underline underline-offset-4 decoration-2 transition-opacity hover:opacity-60"
           style={{
             fontFamily: "'JetBrains Mono', monospace",
@@ -225,6 +245,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
+              onClick={() => posthog.capture("social_profile_clicked", { platform: "linkedin" })}
               className="transition-opacity hover:opacity-60 active:opacity-40"
               style={{ color: "#1a237e" }}
             >
@@ -235,6 +256,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
+              onClick={() => posthog.capture("social_profile_clicked", { platform: "github" })}
               className="transition-opacity hover:opacity-60 active:opacity-40"
               style={{ color: "#1a237e" }}
             >
@@ -245,6 +267,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="X / Twitter"
+              onClick={() => posthog.capture("social_profile_clicked", { platform: "x" })}
               className="transition-opacity hover:opacity-60 active:opacity-40"
               style={{ color: "#1a237e" }}
             >
@@ -253,6 +276,7 @@ export default function Home() {
             <a
               href="mailto:adipalko@gmail.com"
               aria-label="Email"
+              onClick={() => posthog.capture("contact_email_clicked")}
               className="transition-opacity hover:opacity-60 active:opacity-40"
               style={{ color: "#1a237e" }}
             >

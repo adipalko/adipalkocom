@@ -43,6 +43,11 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: '/little-detectives',
+        destination: 'https://little-detectives.vercel.app',
+        permanent: false,
+      },
+      {
         source: '/asinguard',
         destination: 'https://www.getasinguard.com',
         permanent: false,
