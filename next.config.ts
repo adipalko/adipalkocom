@@ -2,12 +2,16 @@ import type { NextConfig } from "next";
 
 // Bites (restaurant list) is a separate Vercel project, served here under /bites
 const BITES_ORIGIN = "https://bites-sooty.vercel.app";
+// The family tree is a separate, password-protected Vercel project, served here under /familytree
+const FAMILYTREE_ORIGIN = "https://familytree-peach-one.vercel.app";
 
 const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: '/bites', destination: `${BITES_ORIGIN}/bites` },
       { source: '/bites/:path*', destination: `${BITES_ORIGIN}/bites/:path*` },
+      { source: '/familytree', destination: `${FAMILYTREE_ORIGIN}/familytree` },
+      { source: '/familytree/:path*', destination: `${FAMILYTREE_ORIGIN}/familytree/:path*` },
     ];
   },
   async redirects() {
